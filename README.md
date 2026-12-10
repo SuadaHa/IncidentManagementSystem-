@@ -1,5 +1,4 @@
 # Campus IT Service Desk and Incident Management System
-
 A MERN-style coursework prototype: React + TypeScript client, Node.js + Express + TypeScript API, and MongoDB/Mongoose persistence.
 
 ## Requirements
@@ -60,9 +59,6 @@ Change these credentials before using the project beyond local demonstration. De
 - `GET /api/dashboard` (support role)
 
 All protected routes require `Authorization: Bearer <token>`.
-
-## Important coursework notes
-This is a working starter artefact, not evidence that you have personally completed every development activity. Run it, inspect and understand the code, adapt it, test it in Postman and record genuine screenshots, defects, fixes and Git commits. Do not claim tests passed until you have run them. The brief requires you to explain and evaluate your own implementation and disclose AI assistance in line with university guidance.
 
 ## Project structure
 ```text
