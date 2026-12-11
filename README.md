@@ -20,7 +20,7 @@ Edit `server/.env` and set `MONGO_URI` and a long random `JWT_SECRET`.
 npm install
 npm run dev
 ```
-The API runs at `http://localhost:5000`. On first start it seeds demo accounts and incidents if the database is empty.
+The API runs at `http://localhost:5173`. On first start it seeds demo accounts and incidents if the database is empty.
 
 ### 3. Install and start the client
 Open a second terminal:
@@ -30,12 +30,6 @@ npm install
 npm run dev
 ```
 Open the Vite URL shown (normally `http://localhost:5173`).
-
-## Demo accounts
-- Support staff: `support@campus.test` / `Support123!`
-- Standard user: `student@campus.test` / `Student123!`
-
-Change these credentials before using the project beyond local demonstration. Demo data is fictional.
 
 ## Main capabilities
 - Registration and login with JWT
