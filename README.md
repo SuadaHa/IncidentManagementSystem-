@@ -1,5 +1,5 @@
 # Campus IT Service Desk and Incident Management System
-A MERN-style coursework prototype: React + TypeScript client, Node.js + Express + TypeScript API, and MongoDB/Mongoose persistence.
+A coursework prototype: React + TypeScript client, Node.js + Express + TypeScript API, and MongoDB/Mongoose persistence.
 
 ## Requirements
 - Node.js 20+
